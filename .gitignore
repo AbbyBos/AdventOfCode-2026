@@ -1,0 +1,22 @@
+# Personal puzzle data and credentials stay local.
+input*.txt
+example*.txt
+inputs/
+.env
+.env.*
+.session
+session.txt
+
+# Python and editors
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.idea/
+.vscode/
+Thumbs.db
+.DS_Store
